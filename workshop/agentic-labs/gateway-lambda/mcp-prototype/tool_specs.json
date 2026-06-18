@@ -1,0 +1,544 @@
+[
+    {
+        "name": "degrees_to_radians",
+        "description": "Converts degrees to radians",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x in degrees",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "radians_to_degrees",
+        "description": "Converts radians to degrees",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x in radians",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "cosine",
+        "description": "Calculates the cosine of x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x in radians",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "sine",
+        "description": "Calculates the sine of x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x in radians",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "tangent",
+        "description": "Calculates the tangent of x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x in radians",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "add",
+        "description": "Adds x and y",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The augend",
+                    "type": "number"
+                },
+                "y": {
+                    "description": "The addend",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x",
+                "y"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "subtract",
+        "description": "Subtracts y from x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The minuend",
+                    "type": "number"
+                },
+                "y": {
+                    "description": "The subtrahend",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x",
+                "y"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "multiply",
+        "description": "Multiplies x by y",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The multiplier",
+                    "type": "number"
+                },
+                "y": {
+                    "description": "The multiplicand",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x",
+                "y"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "divide",
+        "description": "Divides x by y",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The numerator",
+                    "type": "number"
+                },
+                "y": {
+                    "description": "The denominator",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x",
+                "y"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "raise_to_power",
+        "description": "Raise x to the power y",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The base",
+                    "type": "number"
+                },
+                "y": {
+                    "description": "The exponent",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x",
+                "y"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "cube_root",
+        "description": "Calculates the cube root of x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "exponential",
+        "description": "Calculates e raised to the power x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The exponent",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "exponential_base_2",
+        "description": "Calculates 2 raised to the power x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The exponent",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "exponential_minus_1",
+        "description": "Calculates e raised to the power x, minus 1",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The exponent",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "logarithm",
+        "description": "Calculates the logarithm of x to the given base",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value",
+                    "type": "number"
+                },
+                "base": {
+                    "description": "The base (e by default)",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "natural_log_plus_1",
+        "description": "Calculates the natural logarithm of 1+x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "logarithm_base_2",
+        "description": "Calculates the base-2 logarithm of x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "logarithm_base_10",
+        "description": "Calculates the base-10 logarithm of x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    },
+    {
+        "name": "square_root",
+        "description": "Calculates the square root of x",
+        "inputSchema": {
+            "properties": {
+                "x": {
+                    "description": "The value of x",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x"
+            ],
+            "type": "object"
+        },
+        "outputSchema": {
+            "properties": {
+                "result": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "result"
+            ],
+            "type": "object"
+        }
+    }
+]
